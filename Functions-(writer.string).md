@@ -39,5 +39,14 @@ End
 文字列`s`を正規表現`expr`に一致する部分を区切り文字として分解した結果を一次元テキストウェーブとして返します。
 正規表現`expr`がサブパターンを含む場合、サブパターンに一致する部分を間に挟んだテキストウェーブを返します。
 
+```igorpto
+// Example
+
+// パスの分解
+split("root:Package:demo",":") // -> {"root","Packages","demo"}
+// パスの分解 (区切り文字を含む)
+split("root:Package:demo","(:)") // -> {"root",":","Packages",":","demo"}
+```
+
 ## scan(s, expr)
 ## partition(s, expr)
